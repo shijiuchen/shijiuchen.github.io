@@ -53,7 +53,7 @@ Many of the features of dynamic content management systems (like Wordpress) can 
 
 **Published Papers:**
 <ul>
-<li><div class="pubtitle">SoCC 2026</div> &nbsp;Jinyuan Chen, <span class="font-bold">Jiuchen Shi*</span>, Quan Chen*, Weihao Cui, Jie Wu, Minyi Guo. "Ceres: Low-latency Multi-Agent LLM Serving via Perceiving Execution Disparity across Agents". <span class="font-bold">(CCF-B)</span>. <a href="xxxxxx">[paper]</a></li>
+<li><div class="pubtitle">SoCC 2026</div> &nbsp;Jinyuan Chen, <span class="font-bold">Jiuchen Shi*</span>, Quan Chen, Weihao Cui, Jie Wu*, Minyi Guo. "Ceres: Low-latency Multi-Agent LLM Serving via Perceiving Execution Disparity across Agents". <span class="font-bold">(CCF-B)</span>. <a href="xxxxxx">[paper]</a></li>
 <li><div class="pubtitle">HPCA 2026</div> &nbsp;<span class="font-bold">Jiuchen Shi</span>, Hang Zhang, Yixiao Wang, Quan Chen*, Yizhou Shan, Kaihua Fu, Wei Wang, Minyi Guo. "ELORA: Efficient LoRA and KV Cache Management for Multi-LoRA LLM Serving". <span class="font-bold">(CCF-A)</span>. <a href="https://ieeexplore.ieee.org/abstract/document/11408492">[paper]</a></li>
 <li><div class="pubtitle">ICCD 2026</div> &nbsp;Yicheng Chen, <span class="font-bold">Jiuchen Shi*</span>, Yixiao Wang, Quan Chen*, Pu Pang, Minyi Guo. "GraphPlan: Low-Latency Multi-Graph NPU LLM Inference for Variable-Length Prompts". <span class="font-bold">(CCF-B)</span>. <a href="xxx">[paper]</a></li>
 <li><div class="pubtitle">TC 2026</div> &nbsp;<span class="font-bold">Jiuchen Shi</span>, Zhixin Tong, Quan Chen*, Kaihua Fu, Liwei Song, Pengfei Huang, Yinuo Li, Mosong Zhou, Mingliang Yin, Deze Zeng, Xiaohua Tian, Minyi Guo. "Holistic Orchestration of Resource Reservation for Reducing Operation Costs in Geo-distributed Cloud". <span class="font-bold">(CCF-A)</span>. <a href="https://ieeexplore.ieee.org/abstract/document/11692658">[paper]</a></li>
@@ -93,6 +93,7 @@ Honors & Awards
 ======
 <!-- super xxx-->
 + CCF Computility 2026 Outstanding Doctoral Dissertation Award (2026)
++ ICCD 2026 Most Popular Posters Award (2026)
 + Chinese Journal of Computers Best Paper Award (2020-2024)
 + Postdoc fund from Huawei Advanced Computing Department (2025-2026)
 + Shanghai Jiao Tong University Outstanding Ph.D. Scholarship of Yang Yuanqing Education Fund (2024)
